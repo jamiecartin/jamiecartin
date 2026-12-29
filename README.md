@@ -1,6 +1,6 @@
 # Jamie Cartin
 
-Software engineer and technical lead with over 10 years of experience in iOS, gaming platform integration, fintech, and business systems. I'm a senior staff software engineering at YKW Solutions.
+Software engineer and technical lead with over 10 years of experience in iOS, gaming platform integration, fintech, and business systems. I'm a senior staff software engineer at YKW Solutions.
 
 Before that:
 
