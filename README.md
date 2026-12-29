@@ -14,7 +14,7 @@ MS in Computer Software Engineering, Syracuse University.
 
 ## Projects
 
-- [Folio Reader](https://github.com/jamiecartin/ereader-clone): a small EPUB reader for the browser that remembers your place. TypeScript. In progress.
+- [Folio Reader](https://github.com/jamiecartin/ereader-clone): a small reader for your own EPUB books that runs in the browser and remembers your place. TypeScript. [Try it](https://jamiecartin.github.io/ereader-clone/).
 - [Jen Time](https://github.com/jamiecartin/jamiecartin.github.io): adds up hours for a timesheet, including overnight shifts. [Try it](https://jamiecartin.github.io).
 - [Message Cipher](https://github.com/jamiecartin/just-ciphering): a Chrome extension that encodes and decodes messages. JavaScript.
 - [NetflixClone](https://github.com/jamiecartin/NetflixClone): a UIKit course project with two APIs and offline saving. Swift.
